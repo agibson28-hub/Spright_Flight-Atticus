@@ -586,12 +586,20 @@ PrefabInstance:
       value: Obstacle (1)
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6382
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.7056
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.41
+      value: -5.5335
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.17999995
+      value: 0.0053
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.z
@@ -787,12 +795,20 @@ PrefabInstance:
       value: Obstacle (2)
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.9876
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.281
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.3243
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 1.0965
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1019,12 +1035,20 @@ PrefabInstance:
       value: Obstacle
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.278
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.2099
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.33
+      value: -2.469
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.3
+      value: -1.2073
       objectReference: {fileID: 0}
     - target: {fileID: 8970606450810412134, guid: b73e52d9fee9e41f685fa5c18cea9961, type: 3}
       propertyPath: m_LocalPosition.z
